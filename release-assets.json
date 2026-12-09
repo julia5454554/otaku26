@@ -289,6 +289,16 @@
       "sha256": "d2093f94b87aa1ba3d4c7f9fa501614efb865464b526121833f628343035f82e"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.hqhentaiorg": {
+    "apk": {
+      "name": "tachiyomi-pt.hqhentaiorg-v1.6.1.apk",
+      "sha256": "d36b34b5390feecd576c57b9fc568263e960f10c77af8961b446ae54664ed675"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.hqhentaiorg-v1.6.1.jar",
+      "sha256": "f74ab8d992a6b858307fd42a6ac00dc4b0853bf7bbd223710f531bca6e057cf5"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.mangashentais": {
     "apk": {
       "name": "tachiyomi-pt.mangashentais-v1.6.1.apk",

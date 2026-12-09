@@ -428,6 +428,27 @@
         ]
       },
       {
+        "name": "HQHentai.org",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.hqhentaiorg",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/f41fbe1/tachiyomi-pt.hqhentaiorg-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/f41fbe1/tachiyomi-pt.hqhentaiorg-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8191480558793723344",
+            "name": "HQHentai.org",
+            "language": "pt-BR",
+            "homeUrl": "https://www.hqhentai.org"
+          }
+        ]
+      },
+      {
         "name": "Mangas Hentais",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mangashentais",
         "resources": {
