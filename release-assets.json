@@ -249,6 +249,16 @@
       "sha256": "9ec682c8cfac936f831c9cb166be3bf4f7de64939cd0d1295a611122fb2e54a1"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.hq18": {
+    "apk": {
+      "name": "tachiyomi-pt.hq18-v1.6.1.apk",
+      "sha256": "c851c902a39bf40f4fe546790c694c2914ae066e757ab1538ded87736583800b"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.hq18-v1.6.1.jar",
+      "sha256": "ef58f3971bd31824a8ac0f0c7e0cab78a03e4016ff3bd2e400cc294ff1ee4817"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.hqbrasa": {
     "apk": {
       "name": "tachiyomi-pt.hqbrasa-v1.6.1.apk",
