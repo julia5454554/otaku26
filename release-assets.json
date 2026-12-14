@@ -2,11 +2,11 @@
   "eu.kanade.tachiyomi.extension.en.pixibb": {
     "apk": {
       "name": "tachiyomi-en.pixibb-v1.6.1.apk",
-      "sha256": "ae4a3c02ede3bfdb1ee1d2bb7db9ac748f7d98b310b0380d7e30d73e8518904e"
+      "sha256": "d27003ca0c4a2f99bc086b66d5f82b900168dca088441ada819ea1d55297a422"
     },
     "jar": {
       "name": "tachiyomi-en.pixibb-v1.6.1.jar",
-      "sha256": "4fe1413fb4217cc1dc3e2a7e30c8435eb5d7ce82fa42a64cdc15948b59480ad1"
+      "sha256": "ce21881c4f9f8e335e3d6bb056b9e216ce777b3892f41dedea3e3cdea65af48e"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.acervohentai": {
