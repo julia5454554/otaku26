@@ -166,43 +166,86 @@ abstract class Nudelas : KeiSource() {
         val galleryUrl = getChapterUrl(chapter)
         val document = client.get(galleryUrl).asJsoup()
 
-        // 1. Pega o HTML bruto inteiro, onde as 70 fotos estão escondidas
+        // O HTML atual pode trazer a galeria no SSR (#image-feed) e/ou no objeto
+        // NudelasGallery do script; algumas galerias usam /posts/ em vez de uploads.
         val html = document.outerHtml()
+        val urls = linkedMapOf<Int, String>()
 
-        // 2. Regex que busca apenas arquivos .jpg originais terminando em -NÚMERO.jpg
-        // Isso descarta automaticamente .webp, -1024x682.jpg, etc.
-        val regex = Regex("""https://www\.nudelas\.com/wp-content/uploads/[^"\s]+?-(\d+)\.jpg""", RegexOption.IGNORE_CASE)
-
-        val bestUrls = mutableMapOf<Int, String>()
-
-        // 3. Varre o HTML guardando apenas uma URL por número de foto
-        regex.findAll(html).forEach { match ->
-            val num = match.groupValues[1].toIntOrNull() ?: return@forEach
-            val url = match.value
-
-            if (!bestUrls.containsKey(num)) {
-                bestUrls[num] = url
+        fun addImage(number: Int, rawUrl: String) {
+            val url = rawUrl.trim()
+                .replace("\\/", "/")
+                .replace("\\u0026", "&")
+                .replace("&amp;", "&")
+                .let { if (it.startsWith("http://")) "https://${it.removePrefix("http://")}" else it }
+            if (number > 0 && url.startsWith("https://www.nudelas.com/") &&
+                isGalleryImageUrl(url)
+            ) {
+                urls.putIfAbsent(number, url)
             }
         }
 
-        // 4. Fallback de segurança, caso o HTML mude
-        if (bestUrls.isEmpty()) {
-            document.select("div#image-feed img.gallery-image").forEach { img ->
-                val src = img.absUrl("src")
-                val match = Regex("""-(\d+)\.jpg""").find(src)
-                if (match != null) {
-                    val num = match.groupValues[1].toIntOrNull()
-                    if (num != null && !bestUrls.containsKey(num)) {
-                        bestUrls[num] = src
-                    }
-                }
+        // 1. HTML já renderizado: somente imagens marcadas como foto da galeria.
+        document.select("#image-feed img.gallery-image, #image-feed figure[data-foto] img").forEach { img ->
+            val number = img.parents().firstOrNull { it.hasAttr("data-foto") }
+                ?.attr("data-foto")?.toIntOrNull()
+                ?: Regex("(?i)foto\\s*(\\d+)").find(img.attr("alt"))
+                    ?.groupValues?.getOrNull(1)?.toIntOrNull()
+                ?: return@forEach
+            val src = sequenceOf("data-full-url", "data-original", "data-src", "data-lazy-src", "src")
+                .map { img.attr(it) }
+                .firstOrNull { isGalleryImageUrl(it) }
+                ?: return@forEach
+            addImage(number, src)
+        }
+
+        // 2. JSON inline: pega as fotos além das que o HTML renderiza inicialmente.
+        val galleryObject = Regex(
+            """var\s+NudelasGallery\s*=\s*(\{.*?\})\s*;""",
+            RegexOption.DOT_MATCHES_ALL,
+        ).find(html)?.groupValues?.getOrNull(1)
+        if (galleryObject != null) {
+            val imagesJson = galleryObject.substringAfter("\"images\":[", "")
+                .substringBefore("]", "")
+            val imageObjects = Regex("""\{[^{}]*"src"\s*:\s*"([^"]+)"[^{}]*\}""")
+                .findAll(imagesJson)
+            for (match in imageObjects) {
+                val obj = match.value
+                val rawUrl = match.groupValues[1]
+                val number = Regex("""(?i)foto\s*(\d+)""").find(obj)
+                    ?.groupValues?.getOrNull(1)?.toIntOrNull()
+                    ?: Regex("""(?:-|_)(\d+)\.(?:jpe?g|png|webp)""", RegexOption.IGNORE_CASE)
+                        .find(rawUrl)?.groupValues?.getOrNull(1)?.toIntOrNull()
+                    ?: continue
+                addImage(number, rawUrl)
             }
         }
 
-        // 5. Ordena do 1 ao 70 e entrega pro Mihon
-        return bestUrls.toSortedMap().map { (num, url) ->
-            Page(num - 1, url = galleryUrl, imageUrl = url)
+        // Compatibilidade com posts antigos que só tinham URLs wp-content/uploads.
+        if (urls.isEmpty()) {
+            val regex = Regex(
+                """https?://www\.nudelas\.com/wp-content/uploads/[^"\s]+?-(\d+)\.jpg""",
+                RegexOption.IGNORE_CASE,
+            )
+            regex.findAll(html).forEach { match ->
+                val number = match.groupValues[1].toIntOrNull() ?: return@forEach
+                addImage(number, match.value)
+            }
         }
+
+        return urls.toSortedMap().map { (number, url) ->
+            Page(number - 1, url = galleryUrl, imageUrl = url)
+        }
+    }
+
+    private fun isGalleryImageUrl(rawUrl: String): Boolean {
+        val url = rawUrl.trim().substringBefore('?').substringBefore('#')
+            .replace("\\/", "/")
+        if (!url.startsWith("https://www.nudelas.com/") && !url.startsWith("http://www.nudelas.com/")) return false
+        if (url.contains("/wp-content/uploads/")) {
+            if (url.contains("-card-", ignoreCase = true) || url.contains("logo", ignoreCase = true)) return false
+            return Regex("(?i)\\.(jpe?g|png|webp)$").containsMatchIn(url)
+        }
+        return url.contains("/posts/") && Regex("(?i)\\.(jpe?g|png|webp)$").containsMatchIn(url)
     }
 
     // ============================================================

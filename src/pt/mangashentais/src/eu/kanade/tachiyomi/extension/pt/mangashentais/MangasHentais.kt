@@ -140,14 +140,20 @@ abstract class MangasHentais : KeiSource() {
     ): SMangaUpdate {
         val document = client.get(getMangaUrl(manga)).asJsoup()
 
-        val sections = document.select("div.chapter-section[id^=chapter-]")
+        // O site usa seções .chapter-section ou um leitor novo com <details id="capitulo-N">.
+        val sections = document.select(
+            ".chapter-section[id^=chapter-], details.chapter-item[id^=capitulo-]",
+        )
+        val chapterOptions = document.select("#chapter-select-top option[value^=chapter-]")
+        val hasChapterOptions = chapterOptions.size > 1
+        val hasChapterItems = document.select("details.chapter-item[id^=capitulo-]").isNotEmpty()
         val hasLooseImages = document.select("div.foto img").isNotEmpty()
 
-        // Doujin (cap único): sem chapter-section mas com imagens soltas
-        val isSingleChapter = sections.isEmpty() && hasLooseImages
+        // Doujin (cap único): sem leitor multi-capítulo, mas com imagens soltas
+        val isSingleChapter = sections.isEmpty() && !hasChapterOptions && !hasChapterItems && hasLooseImages
 
         // Sem capítulos E sem imagens → vídeo/anime/não-mangá
-        if (sections.isEmpty() && !hasLooseImages) {
+        if (sections.isEmpty() && !hasChapterOptions && !hasChapterItems && !hasLooseImages) {
             return SMangaUpdate(
                 SManga.create().apply {
                     url = manga.url
@@ -164,11 +170,8 @@ abstract class MangasHentais : KeiSource() {
             .filter { it.isNotEmpty() }
             .distinct()
 
-        val description = document.selectFirst("meta[property=og:description]")
-            ?.attr("content")?.trim().orEmpty()
-            .ifBlank {
-                document.selectFirst("meta[name=description]")?.attr("content").orEmpty()
-            }
+        // O site não fornece descrição editorial; og:description contém o texto dos controles do leitor.
+        val description = ""
 
         val cover = document.selectFirst("meta[property=og:image]")?.attr("content").orEmpty()
 
@@ -180,7 +183,7 @@ abstract class MangasHentais : KeiSource() {
                 this.description = description
                 genre = tags.joinToString(", ")
             },
-            parseChapters(sections, manga.url, isSingleChapter),
+            parseChapters(document, sections, chapterOptions, manga.url, isSingleChapter),
         )
     }
 
@@ -197,7 +200,9 @@ abstract class MangasHentais : KeiSource() {
     }
 
     private fun parseChapters(
+        document: Document,
         sections: Elements,
+        chapterOptions: Elements,
         mangaUrl: String,
         singleChapter: Boolean,
     ): List<SChapter> {
@@ -206,23 +211,74 @@ abstract class MangasHentais : KeiSource() {
                 SChapter.create().apply {
                     name = "Capítulo Único"
                     url = mangaUrl
+                    chapter_number = 1f
                     date_upload = 0L
                 },
             )
         }
 
-        return sections.mapNotNull { sec ->
-            val id = sec.id().takeIf { it.startsWith("chapter-") } ?: return@mapNotNull null
-            val num = id.removePrefix("chapter-")
-            val name = sec.selectFirst("h3")?.text()?.trim().orEmpty()
-                .ifBlank { "Capítulo $num" }
+        val chaptersById = linkedMapOf<String, Pair<String, Float>>()
+        val chapterNumberRegex = Regex("(?i)cap[ií]tulo\\s+(\\d+(?:[.,]\\d+)?)")
 
+        sections.forEachIndexed { index, sec ->
+            val id = sec.id().takeIf { it.startsWith("chapter-") || it.startsWith("capitulo-") }
+                ?: return@forEachIndexed
+
+            // O cabeçalho inteiro contém também "17 páginas" e os botões.
+            // A classe .chapter-number traz só o nome do capítulo.
+            val name = (
+                sec.selectFirst(".chapter-number")?.text()
+                    ?: sec.selectFirst("h3")?.text()
+                    ?: sec.selectFirst(".chapter-title")?.text()
+                )
+                ?.trim()
+                .orEmpty()
+                .ifBlank { "Capítulo ${id.removePrefix("chapter-").removePrefix("capitulo-")}" }
+
+            if (sec.hasChapterImages() && !name.contains("em breve", ignoreCase = true)) {
+                val number = chapterNumberRegex.find(name)
+                    ?.groupValues?.getOrNull(1)
+                    ?.replace(',', '.')
+                    ?.toFloatOrNull()
+                    ?: (index + 1).toFloat()
+                chaptersById[id] = name to number
+            }
+        }
+
+        // Fallback para o seletor antigo, caso o site mude a marcação das seções.
+        if (chaptersById.isEmpty()) {
+            chapterOptions.forEachIndexed { index, option ->
+                val id = option.attr("value").takeIf { it.startsWith("chapter-") } ?: return@forEachIndexed
+                val name = option.text().trim()
+                val section = document.getElementById(id)
+                if (name.isNotEmpty() &&
+                    !name.contains("em breve", ignoreCase = true) &&
+                    section?.hasChapterImages() == true
+                ) {
+                    val number = chapterNumberRegex.find(name)
+                        ?.groupValues?.getOrNull(1)
+                        ?.replace(',', '.')
+                        ?.toFloatOrNull()
+                        ?: (index + 1).toFloat()
+                    chaptersById.putIfAbsent(id, name to number)
+                }
+            }
+        }
+
+        return chaptersById.map { (id, chapter) ->
             SChapter.create().apply {
-                this.name = name
+                name = chapter.first
                 url = "$mangaUrl#$id"
+                chapter_number = chapter.second
                 date_upload = 0L
             }
         }
+    }
+
+    private fun Element.hasChapterImages(): Boolean = select("img").any { img ->
+        sequenceOf("data-original", "data-lazy-src", "data-src", "src")
+            .map { img.absUrl(it) }
+            .any { it.startsWith("http") && it.contains("/wp-content/uploads/") && !it.contains("placeholder", true) }
     }
 
     // ─── Páginas do capítulo ──────────────────────────────────────────────
@@ -230,21 +286,32 @@ abstract class MangasHentais : KeiSource() {
     override suspend fun getPageList(chapter: SChapter): List<Page> {
         val rawUrl = chapter.url.substringBefore("#")
         val anchor = chapter.url.substringAfter("#", "")
-        val sectionId = anchor.takeIf { it.startsWith("chapter-") }
+        val sectionId = anchor.takeIf { it.startsWith("chapter-") || it.startsWith("capitulo-") }
 
         val pageUrl = if (rawUrl.startsWith("http")) rawUrl else "$baseUrl$rawUrl"
         val document = client.get(pageUrl).asJsoup()
 
         val scope: Element = if (sectionId != null) {
-            document.selectFirst("div#$sectionId") ?: document
+            document.getElementById(sectionId)
+                ?: document.selectFirst("[id=$sectionId]")
+                ?: document
         } else {
             document
         }
 
-        val images = scope.select("div.foto img").mapNotNull { img ->
-            val src = img.absUrl("src").ifBlank { img.absUrl("data-src") }
-            if (src.isBlank()) return@mapNotNull null
-            if (!src.contains("/wp-content/uploads/")) return@mapNotNull null
+        val scopedImages = scope.select("div.foto img, img.manga-page-img").ifEmpty {
+            // Fallback para capítulos cujo HTML não envolve as páginas em .foto.
+            scope.select(
+                "img[src*='/wp-content/uploads/'], img[data-src*='/wp-content/uploads/'], " +
+                    "img[data-lazy-src*='/wp-content/uploads/'], img[data-original*='/wp-content/uploads/']",
+            )
+        }
+
+        val images = scopedImages.mapNotNull { img ->
+            val src = sequenceOf("data-original", "data-lazy-src", "data-src", "src")
+                .map { img.absUrl(it) }
+                .firstOrNull { it.startsWith("http") && it.contains("/wp-content/uploads/") && !it.contains("placeholder", true) }
+                ?: return@mapNotNull null
 
             val alt = img.attr("alt")
             val cls = img.className()

@@ -41,8 +41,11 @@ abstract class Hentaibnet : KeiSource() {
             ?: return null
 
         val cover = selectFirst("img.attachment-post-thumbnail")
-            ?.let { it.absUrl("data-src").ifBlank { it.absUrl("src") } }
-            ?.takeIf { it.startsWith("http") }
+            ?.let { img ->
+                sequenceOf("data-lazy-src", "data-src", "src")
+                    .map { img.absUrl(it) }
+                    .firstOrNull { it.startsWith("http://") || it.startsWith("https://") }
+            }
             .orEmpty()
 
         return SManga.create().apply {
@@ -56,7 +59,8 @@ abstract class Hentaibnet : KeiSource() {
         val mangas = document.select("div.thumb-conteudo").mapNotNull { it.toSManga() }
 
         val hasNext = document.selectFirst(
-            "a.next[href], a.next.page-numbers[href], link[rel=next], a[rel=next][href]",
+            "ul.paginacao li.next a[href], a.next[href], a.next.page-numbers[href], " +
+                "link[rel=next], a[rel=next][href]",
         ) != null
 
         return MangasPage(mangas, hasNext)

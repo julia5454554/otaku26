@@ -156,11 +156,22 @@ abstract class Hentaibrasil : KeiSource() {
         val referer = getChapterUrl(chapter)
         val document = client.get(referer).asJsoup()
 
-        // Fotos da galeria têm alt="<título> - Foto N"
-        val images = document.select("img[alt*=' - Foto ']")
+        // O site usa dois formatos de galeria: fotos antigas com alt=" - Foto N"
+        // e galerias recentes em .postFotos, onde o alt pode estar vazio.
+        // Captura lazy-load antes de src, que pode ser apenas um placeholder.
+        val galleryImages = document.select(
+            ".postFotos img, img[alt*=' - Foto ']",
+        )
+
+        val images = galleryImages
             .mapNotNull { img ->
-                img.absUrl("src").ifBlank { img.absUrl("data-src") }
-                    .takeIf { it.startsWith("http") && it.contains("/wp-content/uploads/") }
+                sequenceOf("data-original", "data-lazy-src", "data-src", "src")
+                    .map { img.absUrl(it) }
+                    .firstOrNull { url ->
+                        (url.startsWith("http://") || url.startsWith("https://")) &&
+                            url.contains("/wp-content/uploads/") &&
+                            !url.contains("lazy_placeholder")
+                    }
             }
             .distinct()
 

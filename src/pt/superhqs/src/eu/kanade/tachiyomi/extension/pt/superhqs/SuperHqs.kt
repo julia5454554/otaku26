@@ -175,41 +175,50 @@ abstract class SuperHqs : KeiSource() {
         visited.add(url)
 
         val document = client.get(url).asJsoup()
+        val content = document.selectFirst(".entry-content") ?: document
+        val imageUrls = linkedSetOf<String>()
 
-        val images = document.select("img[src*='/wp-content/uploads/']")
-
-        var baseSignature: String? = null
-        for (img in images) {
+        // WordPress galleries link thumbnails to the full-resolution image.
+        // Other posts place full-size pages directly in .entry-content paragraphs.
+        for (
+        img in content.select(
+            ".gallery a[href], img[src*='/wp-content/uploads/'], " +
+                "img[data-src*='/wp-content/uploads/'], img[data-full-url*='/wp-content/uploads/']",
+        )
+        ) {
             if (img.hasClass("thumb") || img.parents().any { it.hasClass("thumb") }) continue
+            if (img.hasClass("wp-post-image") || img.parents().any { it.hasClass("entry-item") }) continue
 
-            val imageUrl = extractImageUrlRaw(img)
-            if (imageUrl != null && isPageImage(imageUrl)) {
-                baseSignature = getImageSignature(imageUrl)
-                if (baseSignature != null) break
+            val link = if (img.tagName() == "a") img else img.parents().firstOrNull { it.tagName() == "a" }
+            val linkUrl = link?.absUrl("href").orEmpty()
+            if (linkUrl.isNotBlank() && !linkUrl.startsWith("$baseUrl/wp-content/uploads/")) continue
+
+            val raw = if (linkUrl.startsWith("$baseUrl/wp-content/uploads/") && isImageUrl(linkUrl)) {
+                linkUrl
+            } else {
+                extractImageUrlRaw(img)
+            } ?: continue
+
+            val filename = raw.substringAfterLast('/').substringBefore('?').lowercase()
+            if (!isImageUrl(raw)) continue
+            if (filename.contains("superhq") || filename.contains("veja-completo") ||
+                filename.contains("banner") || filename.contains("logo") || filename.contains("baixados")
+            ) {
+                continue
             }
+            if (img.hasClass("avatar") || img.parents().any { it.hasClass("avatar") }) continue
+            if (img.parents().any { parent ->
+                    parent.hasClass("banner") || parent.hasClass("anuncios") || parent.hasClass("widget-conteudo")
+                }
+            ) {
+                continue
+            }
+
+            imageUrls.add(raw)
         }
 
-        if (baseSignature != null) {
-            for (img in images) {
-                if (img.hasClass("thumb") || img.parents().any { it.hasClass("thumb") }) continue
-
-                val imageUrl = extractImageUrlRaw(img)
-                if (imageUrl != null && isImageUrl(imageUrl)) {
-                    val sig = getImageSignature(imageUrl)
-                    if (sig != null && areSignaturesSimilar(baseSignature, sig, 0.85)) {
-                        pages.add(Page(pages.size, url = url, imageUrl = imageUrl))
-                    }
-                }
-            }
-        } else {
-            for (img in images) {
-                if (img.hasClass("thumb") || img.parents().any { it.hasClass("thumb") }) continue
-
-                val imageUrl = extractImageUrlWithNumericPattern(img)
-                if (imageUrl != null) {
-                    pages.add(Page(pages.size, url = url, imageUrl = imageUrl))
-                }
-            }
+        imageUrls.forEach { imageUrl ->
+            pages.add(Page(pages.size, url = url, imageUrl = imageUrl))
         }
 
         val nextLink = document.selectFirst("a.botao-r[href*='/pagina/'], a[rel='next']")
