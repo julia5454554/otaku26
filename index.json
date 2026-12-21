@@ -74,13 +74,13 @@
         "name": "HentaiB",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaibnet",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/473c26e/tachiyomi-pt.hentaibnet-v1.6.1.apk",
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibnet-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/473c26e/tachiyomi-pt.hentaibnet-v1.6.1.jar"
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibnet-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -95,13 +95,13 @@
         "name": "Hentai Brasil",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaibrasil",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/b3a0294/tachiyomi-pt.hentaibrasil-v1.6.1.apk",
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibrasil-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/b3a0294/tachiyomi-pt.hentaibrasil-v1.6.1.jar"
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibrasil-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -277,6 +277,27 @@
             "name": "Hentais Blog",
             "language": "pt-BR",
             "homeUrl": "https://hentais.blog"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Season",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.hentaiseason",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaiseason-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaiseason-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "28629678708276",
+            "name": "Hentai Season",
+            "language": "pt-BR",
+            "homeUrl": "https://hentaiseason.com"
           }
         ]
       },
@@ -473,13 +494,13 @@
         "name": "Mangas Hentais",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mangashentais",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/efbceb8/tachiyomi-pt.mangashentais-v1.6.1.apk",
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.mangashentais-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/efbceb8/tachiyomi-pt.mangashentais-v1.6.1.jar"
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.mangashentais-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -641,13 +662,13 @@
         "name": "Nudelas",
         "packageName": "eu.kanade.tachiyomi.extension.pt.nudelas",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.nudelas-v1.6.3.apk",
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.nudelas-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.nudelas-v1.6.3.jar"
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.nudelas-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -830,13 +851,13 @@
         "name": "Super Hqs",
         "packageName": "eu.kanade.tachiyomi.extension.pt.superhqs",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhqs-v1.6.2.apk",
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.superhqs-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhqs-v1.6.2.jar"
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.superhqs-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

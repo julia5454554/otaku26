@@ -61,22 +61,22 @@
   },
   "eu.kanade.tachiyomi.extension.pt.hentaibnet": {
     "apk": {
-      "name": "tachiyomi-pt.hentaibnet-v1.6.1.apk",
-      "sha256": "546d7d4d21ca7ecbbb4bcb2c9959a31af75dffdcc0f88dfa37f323104994c1fe"
+      "name": "tachiyomi-pt.hentaibnet-v1.6.2.apk",
+      "sha256": "3e7588c5b75a1692044fdce10cda1adbdf3878d0da99606474157c1da5d45199"
     },
     "jar": {
-      "name": "tachiyomi-pt.hentaibnet-v1.6.1.jar",
-      "sha256": "7546e4dbcb9b6f4dbf676974d5e982ccbc3bec8cb53cee49f7f2eaf233edac2f"
+      "name": "tachiyomi-pt.hentaibnet-v1.6.2.jar",
+      "sha256": "04b502e66262228cca5da88f58ef7746a6922b149c53eafb92b2f54feb696fba"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.hentaibrasil": {
     "apk": {
-      "name": "tachiyomi-pt.hentaibrasil-v1.6.1.apk",
-      "sha256": "a0edcd28f5a62f2ceed4c16ad4f71ebedfe834c1029bb87e01eca5e0a2c958aa"
+      "name": "tachiyomi-pt.hentaibrasil-v1.6.2.apk",
+      "sha256": "a6854948746f78c52cbb0ae8229f040ea1b694a07a82aed20dddc576794c5ada"
     },
     "jar": {
-      "name": "tachiyomi-pt.hentaibrasil-v1.6.1.jar",
-      "sha256": "af7b30e57ca9c69d34b069465d9253b3a196bb75a1e00be6f1ff8e41f404cdf0"
+      "name": "tachiyomi-pt.hentaibrasil-v1.6.2.jar",
+      "sha256": "ede960cbb7fcefcaa798f12c1b181bfd1bdb3611a27f65e411f0b529040268f4"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.hentaicomics": {
@@ -161,12 +161,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.hentaiseason": {
     "apk": {
-      "name": "tachiyomi-pt.hentaiseason-v1.4.7.apk",
-      "sha256": "679440de6a4d8e23711880c1e07346c77109c5a99d5f6c82bf50dbac8b5eb9bf"
+      "name": "tachiyomi-pt.hentaiseason-v1.6.1.apk",
+      "sha256": "804acc773ae2da84a58a525dbef6221b0e1087ea96d22f228f89c69ad9cd3dd3"
     },
     "jar": {
-      "name": "tachiyomi-pt.hentaiseason-v1.4.7.jar",
-      "sha256": "e3cdba09aa331b01fa32400bdac2af474bfacf6803cf15ba20f55a3be76737ff"
+      "name": "tachiyomi-pt.hentaiseason-v1.6.1.jar",
+      "sha256": "4d4c8de51bc3d198b28c48e8ab9ba40409690dfe59c7db756afb3ea04f3c4d6d"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.hentaiteca": {
@@ -311,12 +311,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.mangashentais": {
     "apk": {
-      "name": "tachiyomi-pt.mangashentais-v1.6.1.apk",
-      "sha256": "e05fda0f976a6a37b42bd86cb170b6263c4891882a822f2a21c98069c0434d7e"
+      "name": "tachiyomi-pt.mangashentais-v1.6.2.apk",
+      "sha256": "c92e9ef17221094a969eb6fe52afb04c86b9aaba0a80cb2e4fba95aa0a1710b2"
     },
     "jar": {
-      "name": "tachiyomi-pt.mangashentais-v1.6.1.jar",
-      "sha256": "c42e12096b75c0d1912e694d6c29afb68d3db498fce1d788bc78e57b03dbf8ed"
+      "name": "tachiyomi-pt.mangashentais-v1.6.2.jar",
+      "sha256": "ea3bc2f1390e25cb799ff3c1ebc2f264df198dd6fe25fb8610c70571e5b16bb7"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.megahq": {
@@ -391,12 +391,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.nudelas": {
     "apk": {
-      "name": "tachiyomi-pt.nudelas-v1.6.3.apk",
-      "sha256": "d5dee1160fdaf5037a22ef1bb88dc023b952254697bf6487f23d2908d66e7ddb"
+      "name": "tachiyomi-pt.nudelas-v1.6.4.apk",
+      "sha256": "efb333fd81f6d37e32795ac59e060be19a549045f1774c7e7e23322d95b3ee51"
     },
     "jar": {
-      "name": "tachiyomi-pt.nudelas-v1.6.3.jar",
-      "sha256": "eee0f2342f398bec6ee53533c04c57d03470c562ae48ff56aa0c61447caf4d8f"
+      "name": "tachiyomi-pt.nudelas-v1.6.4.jar",
+      "sha256": "bca091fc478eedeee8be500d46586a46b6d1a693e23a17bebf2526fc12af6cbe"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.piratahq": {
@@ -481,12 +481,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.superhqs": {
     "apk": {
-      "name": "tachiyomi-pt.superhqs-v1.6.2.apk",
-      "sha256": "87a7c0c18522fdfd718cbcc9c229da02799e7ae7e5cae7d58177ce265dda214d"
+      "name": "tachiyomi-pt.superhqs-v1.6.3.apk",
+      "sha256": "77f3e99f0e89d8b8984869169d11dd751d02e921767e28c3bc39ad15dbf7ca2e"
     },
     "jar": {
-      "name": "tachiyomi-pt.superhqs-v1.6.2.jar",
-      "sha256": "f467cb68739a4556aa4a2a1e583652dc926f8513f60d6464a5d2272ca62dd389"
+      "name": "tachiyomi-pt.superhqs-v1.6.3.jar",
+      "sha256": "f44bef77ae8a77004a31127ed36a798787a35d994f143ee66ae01f7788d8a886"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.tankouhentai": {
