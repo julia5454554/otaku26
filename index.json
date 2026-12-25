@@ -659,6 +659,27 @@
         ]
       },
       {
+        "name": "Oni Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.onihentai",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/292307e/tachiyomi-pt.onihentai-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/onihentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/292307e/tachiyomi-pt.onihentai-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3895821241024517748",
+            "name": "Oni Hentai",
+            "language": "pt-BR",
+            "homeUrl": "https://onihentai.com"
+          }
+        ]
+      },
+      {
         "name": "PirataHq",
         "packageName": "eu.kanade.tachiyomi.extension.pt.piratahq",
         "resources": {

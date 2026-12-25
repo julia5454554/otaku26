@@ -389,6 +389,16 @@
       "sha256": "c747d8e7f4e134ba42576dc021ae5ab105051856e1f8e60a7e6fdfabb858ffea"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.onihentai": {
+    "apk": {
+      "name": "tachiyomi-pt.onihentai-v1.6.3.apk",
+      "sha256": "b39d1d210d1f178b176894e34a9b4f41af20ed098090d95dc2534d7081343e45"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.onihentai-v1.6.3.jar",
+      "sha256": "3cc0326a7d41873676fddc42d0c5ba1b92673bd0617ee2c19ab8f88cca4195ed"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.piratahq": {
     "apk": {
       "name": "tachiyomi-pt.piratahq-v1.6.2.apk",
