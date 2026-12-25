@@ -32,9 +32,9 @@
         "name": "ComicsHentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.comicshentai",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.comicshentai-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.comicshentai-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.comicshentai-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/comicshentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.comicshentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -53,9 +53,9 @@
         "name": "Erosberry",
         "packageName": "eu.kanade.tachiyomi.extension.pt.erosberry",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.erosberry-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.erosberry-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.erosberry-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/erosberry/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.erosberry-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -74,9 +74,9 @@
         "name": "HentaiB",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaibnet",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibnet-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibnet-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaibnet-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaibnet/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaibnet-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -95,9 +95,9 @@
         "name": "Hentai Brasil",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaibrasil",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibrasil-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaibrasil-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaibrasil-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaibrasil/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaibrasil-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -116,9 +116,9 @@
         "name": "HentaiComics",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaicomics",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaicomics-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaicomics-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaicomics-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaicomics/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaicomics-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -137,9 +137,9 @@
         "name": "Hentai da Tia",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaidatia",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaidatia-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaidatia-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaidatia-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaidatia/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaidatia-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -158,9 +158,9 @@
         "name": "HentaiGratis",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaigratis",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaigratis-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaigratis-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaigratis-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaigratis/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaigratis-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -179,9 +179,9 @@
         "name": "Hentai Home",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaihome",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/b784c1f/tachiyomi-pt.hentaihome-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/b784c1f/tachiyomi-pt.hentaihome-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaihome-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaihome/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaihome-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -200,9 +200,9 @@
         "name": "HentaiHq",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaihq",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaihq-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaihq-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaihq-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaihq/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaihq-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -221,9 +221,9 @@
         "name": "Hentai Milf",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaimilf",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/d7622ce/tachiyomi-pt.hentaimilf-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/d7622ce/tachiyomi-pt.hentaimilf-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaimilf-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaimilf/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaimilf-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -242,9 +242,9 @@
         "name": "Hentai Puta",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaiputa",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaiputa-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaiputa-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaiputa-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaiputa/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaiputa-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -263,9 +263,9 @@
         "name": "Hentais Blog",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaisblog",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaisblog-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaisblog-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaisblog-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaisblog/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaisblog-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -284,9 +284,9 @@
         "name": "Hentai Season",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaiseason",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaiseason-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.hentaiseason-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaiseason-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaiseason/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaiseason-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -305,9 +305,9 @@
         "name": "Hentaiteca",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaiteca",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaiteca-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hentaiteca-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaiteca-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaiteca/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaiteca-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -326,9 +326,9 @@
         "name": "Hentai Teca Net",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaitecanet",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/9f1d98c/tachiyomi-pt.hentaitecanet-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/9f1d98c/tachiyomi-pt.hentaitecanet-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaitecanet-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaitecanet/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hentaitecanet-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -344,33 +344,12 @@
         ]
       },
       {
-        "name": "Hot Porn Photos",
-        "packageName": "eu.kanade.tachiyomi.extension.pt.hotpornphotos",
-        "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hotpornphotos-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hotpornphotos-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "3358360006957949297",
-            "name": "Hot Porn Photos",
-            "language": "pt-BR",
-            "homeUrl": "https://www.hotpornphotos.com"
-          }
-        ]
-      },
-      {
         "name": "HQ18",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hq18",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/a2b7e1e/tachiyomi-pt.hq18-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/a2b7e1e/tachiyomi-pt.hq18-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hq18-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hq18/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hq18-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -389,9 +368,9 @@
         "name": "HQ Brasa",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hqbrasa",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/e3b5c4e/tachiyomi-pt.hqbrasa-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/e3b5c4e/tachiyomi-pt.hqbrasa-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqbrasa-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hqbrasa/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqbrasa-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -410,9 +389,9 @@
         "name": "HqErotica",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hqerotica",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hqerotica-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hqerotica-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqerotica-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hqerotica/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqerotica-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -431,9 +410,9 @@
         "name": "HqErotico",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hqerotico",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hqerotico-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hqerotico-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqerotico-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hqerotico/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqerotico-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -452,9 +431,9 @@
         "name": "HQHentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hqhentai",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hqhentai-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.hqhentai-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqhentai-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hqhentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqhentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -473,9 +452,9 @@
         "name": "HQHentai.org",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hqhentaiorg",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/f41fbe1/tachiyomi-pt.hqhentaiorg-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/f41fbe1/tachiyomi-pt.hqhentaiorg-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqhentaiorg-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hqhentaiorg/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.hqhentaiorg-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -494,9 +473,9 @@
         "name": "Mangas Hentais",
         "packageName": "eu.kanade.tachiyomi.extension.pt.mangashentais",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.mangashentais-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.mangashentais-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.mangashentais-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/mangashentais/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.mangashentais-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -515,9 +494,9 @@
         "name": "MegaHQ",
         "packageName": "eu.kanade.tachiyomi.extension.pt.megahq",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/b784c1f/tachiyomi-pt.megahq-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/b784c1f/tachiyomi-pt.megahq-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.megahq-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/megahq/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.megahq-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -536,9 +515,9 @@
         "name": "Melhor Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.melhorhentai",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/c6a61b3/tachiyomi-pt.melhorhentai-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/c6a61b3/tachiyomi-pt.melhorhentai-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.melhorhentai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/melhorhentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.melhorhentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -557,9 +536,9 @@
         "name": "MeuHentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.meuhentai",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.meuhentai-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.meuhentai-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.meuhentai-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/meuhentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.meuhentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -620,9 +599,9 @@
         "name": "NHentai BR",
         "packageName": "eu.kanade.tachiyomi.extension.pt.nhentaibr",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/a32f07f/tachiyomi-pt.nhentaibr-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/a32f07f/tachiyomi-pt.nhentaibr-v1.6.3.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.nhentaibr-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/nhentaibr/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.nhentaibr-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -641,9 +620,9 @@
         "name": "NHentai Net BR",
         "packageName": "eu.kanade.tachiyomi.extension.pt.nhentainetbr",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/e46d399/tachiyomi-pt.nhentainetbr-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/e46d399/tachiyomi-pt.nhentainetbr-v1.6.3.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.nhentainetbr-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/nhentainetbr/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.nhentainetbr-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -662,9 +641,9 @@
         "name": "Nudelas",
         "packageName": "eu.kanade.tachiyomi.extension.pt.nudelas",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.nudelas-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.nudelas-v1.6.4.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.nudelas-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/nudelas/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.nudelas-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -683,9 +662,9 @@
         "name": "PirataHq",
         "packageName": "eu.kanade.tachiyomi.extension.pt.piratahq",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.piratahq-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.piratahq-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.piratahq-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/piratahq/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.piratahq-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -704,9 +683,9 @@
         "name": "Porno Japa",
         "packageName": "eu.kanade.tachiyomi.extension.pt.pornojapa",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/d7622ce/tachiyomi-pt.pornojapa-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/d7622ce/tachiyomi-pt.pornojapa-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.pornojapa-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/pornojapa/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.pornojapa-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -725,9 +704,9 @@
         "name": "Quadrinhos de Sexo",
         "packageName": "eu.kanade.tachiyomi.extension.pt.quadrinhosdesexo",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/7748034/tachiyomi-pt.quadrinhosdesexo-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/7748034/tachiyomi-pt.quadrinhosdesexo-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.quadrinhosdesexo-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/quadrinhosdesexo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.quadrinhosdesexo-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -746,9 +725,9 @@
         "name": "QuadrinhosEroticosBlog",
         "packageName": "eu.kanade.tachiyomi.extension.pt.quadrinhoseroticosblog",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.quadrinhoseroticosblog-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.quadrinhoseroticosblog-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.quadrinhoseroticosblog-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/quadrinhoseroticosblog/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.quadrinhoseroticosblog-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -767,9 +746,9 @@
         "name": "Revistas e Quadrinhos",
         "packageName": "eu.kanade.tachiyomi.extension.pt.revistasequadrinhos",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/5a0a6d6/tachiyomi-pt.revistasequadrinhos-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/5a0a6d6/tachiyomi-pt.revistasequadrinhos-v1.6.3.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.revistasequadrinhos-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/revistasequadrinhos/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.revistasequadrinhos-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -788,9 +767,9 @@
         "name": "SuperHentaiBlog",
         "packageName": "eu.kanade.tachiyomi.extension.pt.superhentaiblog",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhentaiblog-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhentaiblog-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhentaiblog-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/superhentaiblog/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhentaiblog-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -809,9 +788,9 @@
         "name": "SuperHQ",
         "packageName": "eu.kanade.tachiyomi.extension.pt.superhq",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhq-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhq-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhq-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/superhq/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhq-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -830,9 +809,9 @@
         "name": "SuperHqDeSexo",
         "packageName": "eu.kanade.tachiyomi.extension.pt.superhqdesexo",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhqdesexo-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.superhqdesexo-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhqdesexo-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/superhqdesexo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhqdesexo-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -851,9 +830,9 @@
         "name": "Super Hqs",
         "packageName": "eu.kanade.tachiyomi.extension.pt.superhqs",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.superhqs-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/4b5fae5/tachiyomi-pt.superhqs-v1.6.3.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhqs-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/superhqs/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.superhqs-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -869,12 +848,33 @@
         ]
       },
       {
+        "name": "Tankou Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.tankouhentai",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.tankouhentai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/tankouhentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.tankouhentai-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9200419821846585447",
+            "name": "Tankou Hentai",
+            "language": "pt-BR",
+            "homeUrl": "https://tankouhentai.com"
+          }
+        ]
+      },
+      {
         "name": "TheHentai",
         "packageName": "eu.kanade.tachiyomi.extension.pt.thehentai",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/a914e7c/tachiyomi-pt.thehentai-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/a914e7c/tachiyomi-pt.thehentai-v1.6.1.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.thehentai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/thehentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.thehentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -893,9 +893,9 @@
         "name": "3HentaiNetBr",
         "packageName": "eu.kanade.tachiyomi.extension.pt.threehentainetbr",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.threehentainetbr-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/core/src/main/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/dd3b412/tachiyomi-pt.threehentainetbr-v1.6.2.jar"
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.threehentainetbr-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/threehentainetbr/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.threehentainetbr-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
