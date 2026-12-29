@@ -12,8 +12,11 @@ import keiyoushi.network.rateLimit
 import keiyoushi.source.KeiSource
 import keiyoushi.utils.asJsoup
 import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import org.json.JSONArray
+import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
 import java.net.URLEncoder
@@ -24,9 +27,86 @@ abstract class QuadrinhosDeSexo : KeiSource() {
 
     override val supportsLatest = true
 
-    override fun OkHttpClient.Builder.configureClient() = rateLimit(5, 1.seconds)
+    // Limita apenas as páginas HTML: as capas/páginas vêm da CDN e, se entrarem
+    // no mesmo balde de 5 req/s, vários cards ficam sem carregar automaticamente.
+    override fun OkHttpClient.Builder.configureClient() = rateLimit(5, 1.seconds) { !it.encodedPath.startsWith("/wp-content/uploads/") }
 
     // ─── Filtros de URL ───────────────────────────────────────────────────
+
+    private val resizedImageRegex = Regex("-\\d+x\\d+(?=\\.(?:webp|jpe?g|png|gif)$)")
+
+    private fun isContentImageUrl(url: String): Boolean = url.contains("assets.quadrinhosdesexo.com") ||
+        url.contains("quadrinhosdesexo.com/wp-content/uploads/")
+
+    /** Normaliza a URL: codifica caracteres não-ASCII (ex.: "–" → %E2%80%93)
+     * e remove apenas o sufixo de redimensionamento no final do caminho.
+     * Não remove "-300x400" de nomes duplos como "-300x400.jpg.webp", que
+     * virariam um arquivo inexistente (404). */
+    private fun normalizeImageUrl(raw: String): String {
+        val trimmed = raw.trim()
+        if (trimmed.isEmpty()) return ""
+        val url = trimmed.toHttpUrlOrNull() ?: return trimmed
+        val cleanPath = url.encodedPath.replace(resizedImageRegex, "")
+        return url.newBuilder().encodedPath(cleanPath).build().toString()
+    }
+
+    /** Escolhe a maior variante disponível em srcset, com fallback para src/data-src. */
+    private fun bestThumbnailUrl(img: Element): String {
+        val fromSrcset = img.attr("srcset").split(",").mapNotNull { entry ->
+            val parts = entry.trim().split(Regex("\\s+"))
+            val candidate = parts.firstOrNull().orEmpty()
+            val width = parts.getOrNull(1)?.removeSuffix("w")?.toIntOrNull() ?: 0
+            candidate.takeIf { it.isNotEmpty() }?.let { it to width }
+        }.maxByOrNull { it.second }?.first
+
+        val raw = fromSrcset
+            ?: img.absUrl("src").ifBlank { img.absUrl("data-src") }
+        if (raw.isEmpty()) return ""
+        val resolved = if (raw.startsWith("http")) raw else "$baseUrl/${raw.trimStart('/')}"
+        return normalizeImageUrl(resolved)
+    }
+
+    /** Primeira imagem em resolução original da galeria (capa em alta qualidade). */
+    private fun firstFullCover(scope: Element): String? = scope.select("img.attachment-full, img.size-full")
+        .mapNotNull { img ->
+            val src = img.absUrl("src").ifBlank { img.absUrl("data-src") }
+            if (!isContentImageUrl(src) ||
+                img.id().equals("imageAd", ignoreCase = true) ||
+                resizedImageRegex.containsMatchIn(src)
+            ) {
+                null
+            } else {
+                normalizeImageUrl(src)
+            }
+        }
+        .firstOrNull { it.isNotEmpty() }
+
+    /** Uma única chamada à REST API do WordPress resolve a capa full de todos
+     * os cards da página, evitando uma requisição por card. Falha silenciosamente
+     * mantendo as miniaturas do HTML como fallback. */
+    private suspend fun fetchHighResCovers(slugs: List<String>): Map<String, String> {
+        if (slugs.isEmpty()) return emptyMap()
+        val url = "$baseUrl/wp-json/wp/v2/posts".toHttpUrlOrNull()?.newBuilder()
+            ?.addQueryParameter("slug", slugs.joinToString(","))
+            ?.addQueryParameter("per_page", minOf(slugs.size, 100).toString())
+            ?.addQueryParameter("_fields", "link,content")
+            ?.build() ?: return emptyMap()
+
+        return try {
+            val posts = JSONArray(client.get(url.toString()).body.string())
+            val covers = mutableMapOf<String, String>()
+            for (i in 0 until posts.length()) {
+                val post = posts.getJSONObject(i)
+                val slug = post.optString("link").trimEnd('/').substringAfterLast('/')
+                val content = post.optJSONObject("content")?.optString("rendered").orEmpty()
+                if (slug.isEmpty() || content.isEmpty()) continue
+                firstFullCover(Jsoup.parseBodyFragment(content))?.let { covers[slug] = it }
+            }
+            covers
+        } catch (_: Exception) {
+            emptyMap()
+        }
+    }
 
     private val adHostRegex = Regex(
         "(?i)(hqporno\\.com\\.br|webpsts\\.com|pornojapa\\.com)",
@@ -75,8 +155,7 @@ abstract class QuadrinhosDeSexo : KeiSource() {
             ?: return null
 
         val thumb = a.selectFirst("img, div.cn-thumb img")
-            ?.let { it.absUrl("src").ifBlank { it.absUrl("data-src") } }
-            ?.replace(Regex("(-\\d+x\\d+)(?=\\.(webp|jpg|jpeg|png|gif))"), "")
+            ?.let(::bestThumbnailUrl)
             .orEmpty()
 
         return SManga.create().apply {
@@ -86,10 +165,16 @@ abstract class QuadrinhosDeSexo : KeiSource() {
         }
     }
 
-    private fun parseListPage(document: Document): MangasPage {
+    private suspend fun parseListPage(document: Document): MangasPage {
         val mangas = document.select("li.cn-item")
             .mapNotNull { it.toSManga() }
             .distinctBy { it.url }
+
+        // Capas em alta resolução direto na listagem (popular/recentes/busca)
+        val covers = fetchHighResCovers(mangas.map { it.url.trim('/').substringAfterLast('/') })
+        mangas.forEach { manga ->
+            covers[manga.url.trim('/').substringAfterLast('/')]?.let { manga.thumbnail_url = it }
+        }
 
         val hasNext = document.selectFirst(
             "a.next.page-numbers[href], " +
@@ -166,8 +251,12 @@ abstract class QuadrinhosDeSexo : KeiSource() {
                     ?.attr("content")?.trim().orEmpty()
             }
 
-        val cover = document.selectFirst("meta[property=og:image]")
-            ?.attr("content").orEmpty()
+        // og:image é sempre a miniatura 260x360; a primeira imagem full da galeria
+        // é a capa em alta resolução (ex.: 1280x1840, ~10x mais dados).
+        val cover = firstFullCover(document.selectFirst("div.cn-texts") ?: document)
+            ?: normalizeImageUrl(
+                document.selectFirst("meta[property=og:image]")?.attr("content").orEmpty(),
+            )
 
         return SMangaUpdate(
             SManga.create().apply {
@@ -218,9 +307,7 @@ abstract class QuadrinhosDeSexo : KeiSource() {
             if (src.isBlank()) return@mapNotNull null
 
             // Só aceita imagens hospedadas no domínio/CDN do site
-            val isOwnHost = src.contains("assets.quadrinhosdesexo.com") ||
-                src.contains("quadrinhosdesexo.com/wp-content/uploads/")
-            if (!isOwnHost) return@mapNotNull null
+            if (!isContentImageUrl(src)) return@mapNotNull null
 
             // Ignora ads disfarçados de imagem
             val id = img.id()
@@ -235,11 +322,11 @@ abstract class QuadrinhosDeSexo : KeiSource() {
             if (!isGallery) return@mapNotNull null
 
             // Ignora thumbs redimensionadas (sufixos tipo -213x300)
-            if (Regex("-\\d+x\\d+(?=\\.(webp|jpg|jpeg|png))").containsMatchIn(src)) {
+            if (resizedImageRegex.containsMatchIn(src)) {
                 return@mapNotNull null
             }
 
-            src
+            normalizeImageUrl(src)
         }.distinct()
 
         return images.mapIndexed { i, url -> Page(i, url = pageUrl, imageUrl = url) }
