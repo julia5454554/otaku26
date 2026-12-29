@@ -725,13 +725,13 @@
         "name": "Quadrinhos de Sexo",
         "packageName": "eu.kanade.tachiyomi.extension.pt.quadrinhosdesexo",
         "resources": {
-          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.quadrinhosdesexo-v1.6.1.apk",
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/985d098/tachiyomi-pt.quadrinhosdesexo-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/quadrinhosdesexo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/543fd12/tachiyomi-pt.quadrinhosdesexo-v1.6.1.jar"
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/985d098/tachiyomi-pt.quadrinhosdesexo-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

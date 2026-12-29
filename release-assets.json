@@ -421,12 +421,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.quadrinhosdesexo": {
     "apk": {
-      "name": "tachiyomi-pt.quadrinhosdesexo-v1.6.1.apk",
-      "sha256": "2bbd62f56a0156c95a8c2626f2baeaa61dc4e476818cbe7452a585c90cdd5068"
+      "name": "tachiyomi-pt.quadrinhosdesexo-v1.6.2.apk",
+      "sha256": "19a3e1f07219b36760c96ef9b50e90b6bf62f4e5c14be291c28fc3ad9874a5e7"
     },
     "jar": {
-      "name": "tachiyomi-pt.quadrinhosdesexo-v1.6.1.jar",
-      "sha256": "06e5a0b56d28f5d8c294157f25430b1ce3ed45e33af9eddb23b09961ac21ee55"
+      "name": "tachiyomi-pt.quadrinhosdesexo-v1.6.2.jar",
+      "sha256": "7e372274a01ff77a6aa4214f080fa39598af46c33691647418de29b47c0747d0"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.quadrinhoseroticosblog": {
