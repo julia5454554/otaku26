@@ -155,6 +155,27 @@
         ]
       },
       {
+        "name": "Hentai Fusion",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.hentaifusion",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/62f2b1f/tachiyomi-pt.hentaifusion-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaifusion/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/62f2b1f/tachiyomi-pt.hentaifusion-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9042058344355487337",
+            "name": "Hentai Fusion",
+            "language": "pt-BR",
+            "homeUrl": "https://hentaifusion.me"
+          }
+        ]
+      },
+      {
         "name": "HentaiGratis",
         "packageName": "eu.kanade.tachiyomi.extension.pt.hentaigratis",
         "resources": {
@@ -340,6 +361,27 @@
             "name": "Hentai Teca Net",
             "language": "pt-BR",
             "homeUrl": "https://hentaiteca.net"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Tokyo",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.hentaitokyo",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/62f2b1f/tachiyomi-pt.hentaitokyo-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/hentaitokyo/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/62f2b1f/tachiyomi-pt.hentaitokyo-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7059984733794571635",
+            "name": "Hentai Tokyo",
+            "language": "pt-BR",
+            "homeUrl": "https://hentaitokyo.net"
           }
         ]
       },
@@ -655,6 +697,27 @@
             "name": "Nudelas",
             "language": "pt-BR",
             "homeUrl": "https://www.nudelas.com"
+          }
+        ]
+      },
+      {
+        "name": "Nyako Hentai",
+        "packageName": "eu.kanade.tachiyomi.extension.pt.nyakohentai",
+        "resources": {
+          "apkUrl": "https://github.com/julia5454554/otaku26/releases/download/62f2b1f/tachiyomi-pt.nyakohentai-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/julia5454554/otaku26@main/src/pt/nyakohentai/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/julia5454554/otaku26/releases/download/62f2b1f/tachiyomi-pt.nyakohentai-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6623378363555614445",
+            "name": "Nyako Hentai",
+            "language": "pt-BR",
+            "homeUrl": "https://nyakohentai.com"
           }
         ]
       },

@@ -99,6 +99,16 @@
       "sha256": "b27542fe00a1c332c58b90b6b7306aab980465831607d82e88da77b3e2251d04"
     }
   },
+  "eu.kanade.tachiyomi.extension.pt.hentaifusion": {
+    "apk": {
+      "name": "tachiyomi-pt.hentaifusion-v1.6.1.apk",
+      "sha256": "a21ec91419d037bc0d8cb660b14dd091313179a21bab5020c2f3a235f559e7ee"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.hentaifusion-v1.6.1.jar",
+      "sha256": "99fd44b7b4104b437b77977e217f80c063f60ae1a7bcd01d96e37742dfba87ed"
+    }
+  },
   "eu.kanade.tachiyomi.extension.pt.hentaigratis": {
     "apk": {
       "name": "tachiyomi-pt.hentaigratis-v1.6.2.apk",
@@ -191,12 +201,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.hentaitokyo": {
     "apk": {
-      "name": "tachiyomi-pt.hentaitokyo-v1.4.7.apk",
-      "sha256": "223755364297b7970ab8ae37676621c35c77380aa4807dac2dbf688505e08942"
+      "name": "tachiyomi-pt.hentaitokyo-v1.6.1.apk",
+      "sha256": "ea807dbe684e5397026dec338fa56f1a2b9dd7791453ba1dffe09f21c7e358b1"
     },
     "jar": {
-      "name": "tachiyomi-pt.hentaitokyo-v1.4.7.jar",
-      "sha256": "43e9a6878ad020fdbce05abbcedf07fc7eb7d74bafd51459c71fa87f8a96abfd"
+      "name": "tachiyomi-pt.hentaitokyo-v1.6.1.jar",
+      "sha256": "cc9e856938e7320e5c19cd9f5475e6462c07ffea8085ae24abea3bce35f7e2ea"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.hipercool": {
@@ -387,6 +397,16 @@
     "jar": {
       "name": "tachiyomi-pt.nudelas-v1.6.4.jar",
       "sha256": "c747d8e7f4e134ba42576dc021ae5ab105051856e1f8e60a7e6fdfabb858ffea"
+    }
+  },
+  "eu.kanade.tachiyomi.extension.pt.nyakohentai": {
+    "apk": {
+      "name": "tachiyomi-pt.nyakohentai-v1.6.1.apk",
+      "sha256": "583dc2a0f6b6cea827e423eca9d84970dfd789e9d55258e774538d24a3d91fcf"
+    },
+    "jar": {
+      "name": "tachiyomi-pt.nyakohentai-v1.6.1.jar",
+      "sha256": "ac065dd9a7033463406acdcf09932d34dceafe14eb9f6de4b7405cfbce329eae"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.onihentai": {
