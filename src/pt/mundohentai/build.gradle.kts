@@ -6,13 +6,15 @@ plugins {
 
 keiyoushi {
     name = "Mundo Hentai"
-    versionCode = 10
+    versionCode = 11
     contentWarning = ContentWarning.NSFW
-    libVersion = "1.4"
-
+    libVersion = "1.6"
     source {
         lang = "pt-BR"
         baseUrl = "https://mundohentaioficial.com"
-        id = 141171756957474060L
+    }
+    deeplink {
+        host("mundohentaioficial.com")
+        path("/.*")
     }
 }
