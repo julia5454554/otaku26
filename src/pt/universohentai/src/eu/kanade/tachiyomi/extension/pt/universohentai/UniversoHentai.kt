@@ -66,8 +66,7 @@ abstract class UniversoHentai : KeiSource() {
         return normalized.removePrefix(baseUrl).ifBlank { "/" }
     }
 
-    private fun metaContent(document: Document, selector: String): String =
-        document.selectFirst(selector)?.attr("content")?.trim().orEmpty()
+    private fun metaContent(document: Document, selector: String): String = document.selectFirst(selector)?.attr("content")?.trim().orEmpty()
 
     private fun Element.bestImageUrl(): String {
         val srcset = attr("srcset").ifBlank { attr("data-lazy-srcset") }
@@ -176,11 +175,9 @@ abstract class UniversoHentai : KeiSource() {
         return MangasPage(mangas, hasNext)
     }
 
-    override suspend fun getPopularManga(page: Int): MangasPage =
-        fetchListing("$baseUrl/popular/" + if (page > 1) "page/$page/" else "")
+    override suspend fun getPopularManga(page: Int): MangasPage = fetchListing("$baseUrl/popular/" + if (page > 1) "page/$page/" else "")
 
-    override suspend fun getLatestUpdates(page: Int): MangasPage =
-        fetchListing("$baseUrl/ultimos/" + if (page > 1) "page/$page/" else "")
+    override suspend fun getLatestUpdates(page: Int): MangasPage = fetchListing("$baseUrl/ultimos/" + if (page > 1) "page/$page/" else "")
 
     // --- Filtros (aba Navegar) ---
 
@@ -292,11 +289,10 @@ abstract class UniversoHentai : KeiSource() {
         SelectFilter("Cor", colorOptions),
     )
 
-    private fun selectedPath(filters: FilterList, name: String): String =
-        filters.filterIsInstance<SelectFilter>()
-            .firstOrNull { it.name == name }
-            ?.selectedPath()
-            .orEmpty()
+    private fun selectedPath(filters: FilterList, name: String): String = filters.filterIsInstance<SelectFilter>()
+        .firstOrNull { it.name == name }
+        ?.selectedPath()
+        .orEmpty()
 
     override suspend fun getSearchMangaList(page: Int, query: String, filters: FilterList): MangasPage {
         val category = selectedPath(filters, "Categoria")
@@ -332,23 +328,20 @@ abstract class UniversoHentai : KeiSource() {
         return fetchMangaUpdate(manga, emptyList(), true, false).manga.takeIf { it.title.isNotBlank() }
     }
 
-    private fun factLi(document: Document, label: String): Element? =
-        document.select("ul.paginaPostItens li").firstOrNull {
-            it.text().trim().startsWith("$label:", ignoreCase = true)
+    private fun factLi(document: Document, label: String): Element? = document.select("ul.paginaPostItens li").firstOrNull {
+        it.text().trim().startsWith("$label:", ignoreCase = true)
+    }
+
+    private fun factLinks(document: Document, label: String): List<String> = factLi(document, label)?.select("a")
+        ?.map { it.text().trim() }
+        ?.filter {
+            it.isNotEmpty() &&
+                !it.equals("Login", ignoreCase = true) &&
+                !it.equals("Registre-se", ignoreCase = true)
         }
+        .orEmpty()
 
-    private fun factLinks(document: Document, label: String): List<String> =
-        factLi(document, label)?.select("a")
-            ?.map { it.text().trim() }
-            ?.filter {
-                it.isNotEmpty() &&
-                    !it.equals("Login", ignoreCase = true) &&
-                    !it.equals("Registre-se", ignoreCase = true)
-            }
-            .orEmpty()
-
-    private fun factText(document: Document, label: String): String =
-        factLi(document, label)?.text()?.trim()?.substringAfter(":", "")?.trim().orEmpty()
+    private fun factText(document: Document, label: String): String = factLi(document, label)?.text()?.trim()?.substringAfter(":", "")?.trim().orEmpty()
 
     private fun findGalleryUrl(document: Document): String? {
         val candidates = buildList {
@@ -448,19 +441,17 @@ abstract class UniversoHentai : KeiSource() {
 
     // --- Imagem ---
 
-    override fun imageRequest(page: Page): Request {
-        return Request.Builder()
-            .url(page.imageUrl!!)
-            .header("Referer", "$baseUrl/")
-            .header(
-                "User-Agent",
-                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-                    "(KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
-            )
-            .header("Accept", "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
-            .header("Accept-Language", "pt-BR,pt;q=0.9,en;q=0.8")
-            .build()
-    }
+    override fun imageRequest(page: Page): Request = Request.Builder()
+        .url(page.imageUrl!!)
+        .header("Referer", "$baseUrl/")
+        .header(
+            "User-Agent",
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+                "(KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+        )
+        .header("Accept", "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
+        .header("Accept-Language", "pt-BR,pt;q=0.9,en;q=0.8")
+        .build()
 }
 
 private class SelectFilter(
