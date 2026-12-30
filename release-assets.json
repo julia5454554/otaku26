@@ -351,22 +351,22 @@
   },
   "eu.kanade.tachiyomi.extension.pt.muitohentai": {
     "apk": {
-      "name": "tachiyomi-pt.muitohentai-v1.4.4.apk",
-      "sha256": "a8dd8b0bfb280c8b4e720e5068fc687b1afb6baf7144c347de9cec2beaa6c9e4"
+      "name": "tachiyomi-pt.muitohentai-v1.6.5.apk",
+      "sha256": "d3c90b4adefe495481b8d92f3e1b4550667feb9a298db5fed3860a15666b9f69"
     },
     "jar": {
-      "name": "tachiyomi-pt.muitohentai-v1.4.4.jar",
-      "sha256": "6920a4eb4b16b40ae943927c4cadfda2c205065b142e363bedd59347c5b21568"
+      "name": "tachiyomi-pt.muitohentai-v1.6.5.jar",
+      "sha256": "77807ccfb85193b7821c8331f1e7e236dcd9468ea84ea75b5d3e1666199c68ea"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mundohentai": {
     "apk": {
-      "name": "tachiyomi-pt.mundohentai-v1.4.10.apk",
-      "sha256": "ae025b559fd60a9496cea80ec5c27f1cf5fa7602d38cb6de5f6c2da1d63806a9"
+      "name": "tachiyomi-pt.mundohentai-v1.6.11.apk",
+      "sha256": "0421fbd4a490382e3025d080800f363e182918f3a735e1ac668061fe814d4445"
     },
     "jar": {
-      "name": "tachiyomi-pt.mundohentai-v1.4.10.jar",
-      "sha256": "3779774d2dd80206a19d7d423cd5e1f45b2c67dbbfe9c0499b0aeeeacb5cdf55"
+      "name": "tachiyomi-pt.mundohentai-v1.6.11.jar",
+      "sha256": "1f39c6288088d8b36d64a683da172058bbe049a0477d3d04ac1af8dfada68afc"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.nhentaibr": {
@@ -551,12 +551,12 @@
   },
   "eu.kanade.tachiyomi.extension.pt.universohentai": {
     "apk": {
-      "name": "tachiyomi-pt.universohentai-v1.4.7.apk",
-      "sha256": "b1b4a6bc14f709453fbd30cd18f80ecc05208aa4cfd29e64271ce422ecb445ad"
+      "name": "tachiyomi-pt.universohentai-v1.6.2.apk",
+      "sha256": "df965b08fcc19221e135597d12bf4997037749585d5d4a04ee361dd0c5d618d2"
     },
     "jar": {
-      "name": "tachiyomi-pt.universohentai-v1.4.7.jar",
-      "sha256": "bcabeae496a5c1387079acbc46635e6efc4113e58ef00ea1b1c50612e3e145ac"
+      "name": "tachiyomi-pt.universohentai-v1.6.2.jar",
+      "sha256": "390d14f82377b958d6f71203c519b8a4dec80069ba7d3b7722e656699de404c2"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.zettahq": {
