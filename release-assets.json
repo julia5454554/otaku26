@@ -351,22 +351,22 @@
   },
   "eu.kanade.tachiyomi.extension.pt.muitohentai": {
     "apk": {
-      "name": "tachiyomi-pt.muitohentai-v1.6.5.apk",
-      "sha256": "d3c90b4adefe495481b8d92f3e1b4550667feb9a298db5fed3860a15666b9f69"
+      "name": "tachiyomi-pt.muitohentai-v1.6.6.apk",
+      "sha256": "58f7e1826aec692c96963c79a99bda64cccadd8378f09d1181f9a3a6ce86db52"
     },
     "jar": {
-      "name": "tachiyomi-pt.muitohentai-v1.6.5.jar",
-      "sha256": "77807ccfb85193b7821c8331f1e7e236dcd9468ea84ea75b5d3e1666199c68ea"
+      "name": "tachiyomi-pt.muitohentai-v1.6.6.jar",
+      "sha256": "fe6e5e04ae04bb0d0f4eed620fcda8dc134f0a737f3c614e47c896cf3d1b99be"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.mundohentai": {
     "apk": {
-      "name": "tachiyomi-pt.mundohentai-v1.6.11.apk",
-      "sha256": "0421fbd4a490382e3025d080800f363e182918f3a735e1ac668061fe814d4445"
+      "name": "tachiyomi-pt.mundohentai-v1.6.12.apk",
+      "sha256": "f0dff5dc1d0b80426427a8e62d50e4a40b0ea39fe2fd888b12af3bcb468c334a"
     },
     "jar": {
-      "name": "tachiyomi-pt.mundohentai-v1.6.11.jar",
-      "sha256": "1f39c6288088d8b36d64a683da172058bbe049a0477d3d04ac1af8dfada68afc"
+      "name": "tachiyomi-pt.mundohentai-v1.6.12.jar",
+      "sha256": "624e6b2612401d93928af41c63f1729143a62d46fd8b1bb4b583dfca79fc05d0"
     }
   },
   "eu.kanade.tachiyomi.extension.pt.nhentaibr": {
